@@ -1,0 +1,5 @@
+# ran-online-tool gems (build 5fwm-eaa0e5)
+source "https://rubygems.org"
+
+gem "rspec"
+# bgvv-9b8d
