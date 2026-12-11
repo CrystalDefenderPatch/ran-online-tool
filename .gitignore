@@ -1,0 +1,8 @@
+# 5fwm-eaa0e5
+*.gem
+.DS_Store
+target/
+*.log
+Thumbs.db
+tmp/
+# ug93-ed4d
